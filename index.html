@@ -13,40 +13,47 @@
 </head>
 <body class="min-h-dvh bg-surface font-sans text-on-surface antialiased lg:flex">
 
-  <!-- Menu de navegação -->
-  <nav aria-label="Menu principal" class="flex flex-col gap-4 bg-surface-container-low p-3 lg:sticky lg:top-0 lg:h-dvh lg:w-70 lg:shrink-0">
-    <a href="#" class="flex items-center self-start rounded-xl px-4 py-3 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+  <!-- Topo com a marca (só no mobile e tablet; no desktop a marca fica no menu lateral) -->
+  <header class="px-4 pt-4 md:px-8 lg:hidden">
+    <a href="#" class="inline-flex rounded-xl focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+      <img src="img/granafy-logo.svg" alt="Granafy" width="117" height="32" class="h-8 w-auto">
+    </a>
+  </header>
+
+  <!-- Menu de navegação: barra inferior fixa no mobile/tablet, menu lateral no desktop -->
+  <nav aria-label="Menu principal" class="fixed inset-x-0 bottom-0 z-10 bg-surface-container-low lg:sticky lg:top-0 lg:flex lg:h-dvh lg:w-70 lg:shrink-0 lg:flex-col lg:gap-4 lg:p-3">
+    <a href="#" class="hidden items-center self-start rounded-xl px-4 py-3 lg:flex focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
       <img src="img/granafy-logo.svg" alt="Granafy" width="146" height="40" class="h-10 w-auto">
     </a>
-    <ul class="flex flex-col gap-1">
+    <ul class="grid h-20 grid-cols-4 lg:flex lg:h-auto lg:flex-col lg:gap-1">
       <li>
-        <a href="#" class="flex h-14 items-center gap-3 rounded-full px-4 text-sm/5 font-medium text-on-surface-variant hover:bg-on-surface/8 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
-          <span class="icon size-6 text-2xl/none" aria-hidden="true">home</span>
+        <a href="#" class="group flex h-full flex-col items-center justify-center gap-1 text-xs/4 font-medium text-on-surface-variant aria-[current=page]:text-on-surface lg:h-14 lg:flex-row lg:justify-start lg:gap-3 lg:rounded-full lg:px-4 lg:text-sm/5 lg:hover:not-aria-[current=page]:bg-on-surface/8 lg:aria-[current=page]:bg-secondary-container lg:aria-[current=page]:text-on-secondary-container focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+          <span class="flex h-8 w-16 items-center justify-center rounded-full group-hover:bg-on-surface/8 group-aria-[current=page]:bg-secondary-container group-aria-[current=page]:text-on-secondary-container lg:size-6 lg:group-hover:bg-transparent lg:group-aria-[current=page]:bg-transparent"><span class="icon size-6 text-2xl/none" aria-hidden="true">home</span></span>
           Início
         </a>
       </li>
       <li>
-        <a href="#" aria-current="page" class="flex h-14 items-center gap-3 rounded-full bg-secondary-container px-4 text-sm/5 font-medium text-on-secondary-container focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
-          <span class="icon icon-filled size-6 text-2xl/none" aria-hidden="true">savings</span>
+        <a href="#" aria-current="page" class="group flex h-full flex-col items-center justify-center gap-1 text-xs/4 font-medium text-on-surface-variant aria-[current=page]:text-on-surface lg:h-14 lg:flex-row lg:justify-start lg:gap-3 lg:rounded-full lg:px-4 lg:text-sm/5 lg:hover:not-aria-[current=page]:bg-on-surface/8 lg:aria-[current=page]:bg-secondary-container lg:aria-[current=page]:text-on-secondary-container focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+          <span class="flex h-8 w-16 items-center justify-center rounded-full group-hover:bg-on-surface/8 group-aria-[current=page]:bg-secondary-container group-aria-[current=page]:text-on-secondary-container lg:size-6 lg:group-hover:bg-transparent lg:group-aria-[current=page]:bg-transparent"><span class="icon icon-filled size-6 text-2xl/none" aria-hidden="true">savings</span></span>
           Receitas
         </a>
       </li>
       <li>
-        <a href="#" class="flex h-14 items-center gap-3 rounded-full px-4 text-sm/5 font-medium text-on-surface-variant hover:bg-on-surface/8 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
-          <span class="icon size-6 text-2xl/none" aria-hidden="true">receipt_long</span>
+        <a href="#" class="group flex h-full flex-col items-center justify-center gap-1 text-xs/4 font-medium text-on-surface-variant aria-[current=page]:text-on-surface lg:h-14 lg:flex-row lg:justify-start lg:gap-3 lg:rounded-full lg:px-4 lg:text-sm/5 lg:hover:not-aria-[current=page]:bg-on-surface/8 lg:aria-[current=page]:bg-secondary-container lg:aria-[current=page]:text-on-secondary-container focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+          <span class="flex h-8 w-16 items-center justify-center rounded-full group-hover:bg-on-surface/8 group-aria-[current=page]:bg-secondary-container group-aria-[current=page]:text-on-secondary-container lg:size-6 lg:group-hover:bg-transparent lg:group-aria-[current=page]:bg-transparent"><span class="icon size-6 text-2xl/none" aria-hidden="true">receipt_long</span></span>
           Despesas
         </a>
       </li>
       <li>
-        <a href="#" class="flex h-14 items-center gap-3 rounded-full px-4 text-sm/5 font-medium text-on-surface-variant hover:bg-on-surface/8 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
-          <span class="icon size-6 text-2xl/none" aria-hidden="true">bar_chart</span>
+        <a href="#" class="group flex h-full flex-col items-center justify-center gap-1 text-xs/4 font-medium text-on-surface-variant aria-[current=page]:text-on-surface lg:h-14 lg:flex-row lg:justify-start lg:gap-3 lg:rounded-full lg:px-4 lg:text-sm/5 lg:hover:not-aria-[current=page]:bg-on-surface/8 lg:aria-[current=page]:bg-secondary-container lg:aria-[current=page]:text-on-secondary-container focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+          <span class="flex h-8 w-16 items-center justify-center rounded-full group-hover:bg-on-surface/8 group-aria-[current=page]:bg-secondary-container group-aria-[current=page]:text-on-secondary-container lg:size-6 lg:group-hover:bg-transparent lg:group-aria-[current=page]:bg-transparent"><span class="icon size-6 text-2xl/none" aria-hidden="true">bar_chart</span></span>
           Relatórios
         </a>
       </li>
     </ul>
   </nav>
 
-  <main class="flex min-w-0 flex-1 flex-col gap-6 px-4 py-6 md:px-8 lg:px-10 lg:py-8">
+  <main class="flex min-w-0 flex-1 flex-col gap-6 px-4 pt-6 pb-28 md:px-8 lg:px-10 lg:py-8">
 
     <!-- Cabeçalho da página -->
     <header class="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
@@ -108,10 +115,10 @@
     <!-- Lista de receitas -->
     <section aria-labelledby="lista-titulo">
       <h2 id="lista-titulo" class="sr-only">Lista de receitas</h2>
-      <div class="overflow-x-auto rounded-2xl bg-surface-container-low">
-        <table class="w-full border-collapse text-left">
+      <div class="md:overflow-hidden md:rounded-2xl md:bg-surface-container-low">
+        <table class="w-full border-collapse text-left flex flex-col gap-4 md:table">
           <caption class="sr-only">Receitas de setembro e outubro de 2026, agrupadas por mês</caption>
-          <thead class="text-sm/5 text-on-surface-variant">
+          <thead class="sr-only md:not-sr-only md:table-header-group text-sm/5 text-on-surface-variant">
             <tr>
               <th scope="col" class="h-14 px-6 text-left font-medium">Descrição</th>
               <th scope="col" class="px-4 text-left font-medium">Data</th>
@@ -119,53 +126,53 @@
               <th scope="col" class="px-6 text-right font-medium">Ações</th>
             </tr>
           </thead>
-          <tbody>
-            <tr class="bg-surface-container text-sm/5 font-medium">
-              <th scope="rowgroup" colspan="2" class="text-left font-medium h-12 px-6">Outubro 2026</th>
-              <td colspan="2" class="text-right tabular-nums px-6"><span class="sr-only">Total de outubro: </span>R$ 9.612,45</td>
+          <tbody class="flex flex-col gap-2 md:table-row-group">
+            <tr class="bg-surface-container text-sm/5 font-medium flex items-center justify-between rounded-xl px-4 py-3 md:table-row md:rounded-none md:p-0">
+              <th scope="rowgroup" colspan="2" class="text-left font-medium md:table-cell md:h-12 md:px-6">Outubro 2026</th>
+              <td colspan="2" class="text-right tabular-nums md:table-cell md:px-6"><span class="sr-only">Total de outubro: </span>R$ 9.612,45</td>
             </tr>
-            <tr class="border-t border-outline-variant">
-              <td class="h-16 px-6">
+            <tr class="grid grid-cols-[1fr_auto] items-center gap-x-2 rounded-2xl bg-surface-container-low py-2 pr-1 pl-4 md:table-row md:rounded-none md:bg-transparent md:p-0 md:border-t md:border-outline-variant">
+              <td class="col-start-1 row-start-1 min-w-0 md:table-cell md:h-16 md:px-6">
                 <div class="flex items-center gap-4">
                   <span class="flex size-10 shrink-0 items-center justify-center rounded-full bg-surface-container text-primary"><span class="icon size-6 text-2xl/none" aria-hidden="true">trending_up</span></span>
                   <span class="text-base">Rendimentos</span>
                 </div>
               </td>
-              <td class="text-sm/5 text-on-surface-variant px-4"><time datetime="2026-10-10">10/10/2026</time></td>
-              <td class="text-right font-medium text-primary tabular-nums px-4">R$ 312,45</td>
-              <td class="pr-3">
+              <td class="text-sm/5 text-on-surface-variant col-start-1 row-start-2 pl-14 md:table-cell md:px-4"><time datetime="2026-10-10">10/10/2026</time></td>
+              <td class="text-right font-medium text-primary tabular-nums col-start-2 row-start-1 pr-3 md:table-cell md:px-4">R$ 312,45</td>
+              <td class="col-start-2 row-start-2 md:table-cell md:pr-3">
                 <div class="flex justify-end">
                   <button type="button" aria-label="Editar Rendimentos" class="flex size-12 items-center justify-center rounded-full text-on-surface-variant hover:bg-on-surface/8 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"><span class="icon size-6 text-2xl/none" aria-hidden="true">edit</span></button>
                   <button type="button" aria-label="Excluir Rendimentos" class="flex size-12 items-center justify-center rounded-full text-on-surface-variant hover:bg-on-surface/8 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"><span class="icon size-6 text-2xl/none" aria-hidden="true">delete</span></button>
                 </div>
               </td>
             </tr>
-            <tr class="border-t border-outline-variant">
-              <td class="h-16 px-6">
+            <tr class="grid grid-cols-[1fr_auto] items-center gap-x-2 rounded-2xl bg-surface-container-low py-2 pr-1 pl-4 md:table-row md:rounded-none md:bg-transparent md:p-0 md:border-t md:border-outline-variant">
+              <td class="col-start-1 row-start-1 min-w-0 md:table-cell md:h-16 md:px-6">
                 <div class="flex items-center gap-4">
                   <span class="flex size-10 shrink-0 items-center justify-center rounded-full bg-surface-container text-primary"><span class="icon size-6 text-2xl/none" aria-hidden="true">work</span></span>
                   <span class="text-base">Freelance</span>
                 </div>
               </td>
-              <td class="text-sm/5 text-on-surface-variant px-4"><time datetime="2026-10-08">08/10/2026</time></td>
-              <td class="text-right font-medium text-primary tabular-nums px-4">R$ 2.500,00</td>
-              <td class="pr-3">
+              <td class="text-sm/5 text-on-surface-variant col-start-1 row-start-2 pl-14 md:table-cell md:px-4"><time datetime="2026-10-08">08/10/2026</time></td>
+              <td class="text-right font-medium text-primary tabular-nums col-start-2 row-start-1 pr-3 md:table-cell md:px-4">R$ 2.500,00</td>
+              <td class="col-start-2 row-start-2 md:table-cell md:pr-3">
                 <div class="flex justify-end">
                   <button type="button" aria-label="Editar Freelance" class="flex size-12 items-center justify-center rounded-full text-on-surface-variant hover:bg-on-surface/8 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"><span class="icon size-6 text-2xl/none" aria-hidden="true">edit</span></button>
                   <button type="button" aria-label="Excluir Freelance" class="flex size-12 items-center justify-center rounded-full text-on-surface-variant hover:bg-on-surface/8 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"><span class="icon size-6 text-2xl/none" aria-hidden="true">delete</span></button>
                 </div>
               </td>
             </tr>
-            <tr class="border-t border-outline-variant">
-              <td class="h-16 px-6">
+            <tr class="grid grid-cols-[1fr_auto] items-center gap-x-2 rounded-2xl bg-surface-container-low py-2 pr-1 pl-4 md:table-row md:rounded-none md:bg-transparent md:p-0 md:border-t md:border-outline-variant">
+              <td class="col-start-1 row-start-1 min-w-0 md:table-cell md:h-16 md:px-6">
                 <div class="flex items-center gap-4">
                   <span class="flex size-10 shrink-0 items-center justify-center rounded-full bg-surface-container text-primary"><span class="icon size-6 text-2xl/none" aria-hidden="true">payments</span></span>
                   <span class="text-base">Salário</span>
                 </div>
               </td>
-              <td class="text-sm/5 text-on-surface-variant px-4"><time datetime="2026-10-05">05/10/2026</time></td>
-              <td class="text-right font-medium text-primary tabular-nums px-4">R$ 6.800,00</td>
-              <td class="pr-3">
+              <td class="text-sm/5 text-on-surface-variant col-start-1 row-start-2 pl-14 md:table-cell md:px-4"><time datetime="2026-10-05">05/10/2026</time></td>
+              <td class="text-right font-medium text-primary tabular-nums col-start-2 row-start-1 pr-3 md:table-cell md:px-4">R$ 6.800,00</td>
+              <td class="col-start-2 row-start-2 md:table-cell md:pr-3">
                 <div class="flex justify-end">
                   <button type="button" aria-label="Editar Salário" class="flex size-12 items-center justify-center rounded-full text-on-surface-variant hover:bg-on-surface/8 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"><span class="icon size-6 text-2xl/none" aria-hidden="true">edit</span></button>
                   <button type="button" aria-label="Excluir Salário" class="flex size-12 items-center justify-center rounded-full text-on-surface-variant hover:bg-on-surface/8 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"><span class="icon size-6 text-2xl/none" aria-hidden="true">delete</span></button>
@@ -173,53 +180,53 @@
               </td>
             </tr>
           </tbody>
-          <tbody>
-            <tr class="bg-surface-container text-sm/5 font-medium">
-              <th scope="rowgroup" colspan="2" class="text-left font-medium h-12 px-6">Setembro 2026</th>
-              <td colspan="2" class="text-right tabular-nums px-6"><span class="sr-only">Total de setembro: </span>R$ 8.880,00</td>
+          <tbody class="flex flex-col gap-2 md:table-row-group">
+            <tr class="bg-surface-container text-sm/5 font-medium flex items-center justify-between rounded-xl px-4 py-3 md:table-row md:rounded-none md:p-0">
+              <th scope="rowgroup" colspan="2" class="text-left font-medium md:table-cell md:h-12 md:px-6">Setembro 2026</th>
+              <td colspan="2" class="text-right tabular-nums md:table-cell md:px-6"><span class="sr-only">Total de setembro: </span>R$ 8.880,00</td>
             </tr>
-            <tr class="border-t border-outline-variant">
-              <td class="h-16 px-6">
+            <tr class="grid grid-cols-[1fr_auto] items-center gap-x-2 rounded-2xl bg-surface-container-low py-2 pr-1 pl-4 md:table-row md:rounded-none md:bg-transparent md:p-0 md:border-t md:border-outline-variant">
+              <td class="col-start-1 row-start-1 min-w-0 md:table-cell md:h-16 md:px-6">
                 <div class="flex items-center gap-4">
                   <span class="flex size-10 shrink-0 items-center justify-center rounded-full bg-surface-container text-primary"><span class="icon size-6 text-2xl/none" aria-hidden="true">currency_exchange</span></span>
                   <span class="text-base">Reembolso</span>
                 </div>
               </td>
-              <td class="text-sm/5 text-on-surface-variant px-4"><time datetime="2026-09-25">25/09/2026</time></td>
-              <td class="text-right font-medium text-primary tabular-nums px-4">R$ 180,00</td>
-              <td class="pr-3">
+              <td class="text-sm/5 text-on-surface-variant col-start-1 row-start-2 pl-14 md:table-cell md:px-4"><time datetime="2026-09-25">25/09/2026</time></td>
+              <td class="text-right font-medium text-primary tabular-nums col-start-2 row-start-1 pr-3 md:table-cell md:px-4">R$ 180,00</td>
+              <td class="col-start-2 row-start-2 md:table-cell md:pr-3">
                 <div class="flex justify-end">
                   <button type="button" aria-label="Editar Reembolso" class="flex size-12 items-center justify-center rounded-full text-on-surface-variant hover:bg-on-surface/8 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"><span class="icon size-6 text-2xl/none" aria-hidden="true">edit</span></button>
                   <button type="button" aria-label="Excluir Reembolso" class="flex size-12 items-center justify-center rounded-full text-on-surface-variant hover:bg-on-surface/8 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"><span class="icon size-6 text-2xl/none" aria-hidden="true">delete</span></button>
                 </div>
               </td>
             </tr>
-            <tr class="border-t border-outline-variant">
-              <td class="h-16 px-6">
+            <tr class="grid grid-cols-[1fr_auto] items-center gap-x-2 rounded-2xl bg-surface-container-low py-2 pr-1 pl-4 md:table-row md:rounded-none md:bg-transparent md:p-0 md:border-t md:border-outline-variant">
+              <td class="col-start-1 row-start-1 min-w-0 md:table-cell md:h-16 md:px-6">
                 <div class="flex items-center gap-4">
                   <span class="flex size-10 shrink-0 items-center justify-center rounded-full bg-surface-container text-primary"><span class="icon size-6 text-2xl/none" aria-hidden="true">sell</span></span>
                   <span class="text-base">Venda de notebook</span>
                 </div>
               </td>
-              <td class="text-sm/5 text-on-surface-variant px-4"><time datetime="2026-09-18">18/09/2026</time></td>
-              <td class="text-right font-medium text-primary tabular-nums px-4">R$ 1.900,00</td>
-              <td class="pr-3">
+              <td class="text-sm/5 text-on-surface-variant col-start-1 row-start-2 pl-14 md:table-cell md:px-4"><time datetime="2026-09-18">18/09/2026</time></td>
+              <td class="text-right font-medium text-primary tabular-nums col-start-2 row-start-1 pr-3 md:table-cell md:px-4">R$ 1.900,00</td>
+              <td class="col-start-2 row-start-2 md:table-cell md:pr-3">
                 <div class="flex justify-end">
                   <button type="button" aria-label="Editar Venda de notebook" class="flex size-12 items-center justify-center rounded-full text-on-surface-variant hover:bg-on-surface/8 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"><span class="icon size-6 text-2xl/none" aria-hidden="true">edit</span></button>
                   <button type="button" aria-label="Excluir Venda de notebook" class="flex size-12 items-center justify-center rounded-full text-on-surface-variant hover:bg-on-surface/8 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"><span class="icon size-6 text-2xl/none" aria-hidden="true">delete</span></button>
                 </div>
               </td>
             </tr>
-            <tr class="border-t border-outline-variant">
-              <td class="h-16 px-6">
+            <tr class="grid grid-cols-[1fr_auto] items-center gap-x-2 rounded-2xl bg-surface-container-low py-2 pr-1 pl-4 md:table-row md:rounded-none md:bg-transparent md:p-0 md:border-t md:border-outline-variant">
+              <td class="col-start-1 row-start-1 min-w-0 md:table-cell md:h-16 md:px-6">
                 <div class="flex items-center gap-4">
                   <span class="flex size-10 shrink-0 items-center justify-center rounded-full bg-surface-container text-primary"><span class="icon size-6 text-2xl/none" aria-hidden="true">payments</span></span>
                   <span class="text-base">Salário</span>
                 </div>
               </td>
-              <td class="text-sm/5 text-on-surface-variant px-4"><time datetime="2026-09-05">05/09/2026</time></td>
-              <td class="text-right font-medium text-primary tabular-nums px-4">R$ 6.800,00</td>
-              <td class="pr-3">
+              <td class="text-sm/5 text-on-surface-variant col-start-1 row-start-2 pl-14 md:table-cell md:px-4"><time datetime="2026-09-05">05/09/2026</time></td>
+              <td class="text-right font-medium text-primary tabular-nums col-start-2 row-start-1 pr-3 md:table-cell md:px-4">R$ 6.800,00</td>
+              <td class="col-start-2 row-start-2 md:table-cell md:pr-3">
                 <div class="flex justify-end">
                   <button type="button" aria-label="Editar Salário" class="flex size-12 items-center justify-center rounded-full text-on-surface-variant hover:bg-on-surface/8 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"><span class="icon size-6 text-2xl/none" aria-hidden="true">edit</span></button>
                   <button type="button" aria-label="Excluir Salário" class="flex size-12 items-center justify-center rounded-full text-on-surface-variant hover:bg-on-surface/8 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"><span class="icon size-6 text-2xl/none" aria-hidden="true">delete</span></button>
