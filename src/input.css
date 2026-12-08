@@ -38,7 +38,25 @@
   --color-error: #ba1a1a;
 }
 
-/* Ícone preenchido (Material Symbols, eixo FILL) — usado no item ativo do menu */
+/* Ícones Material Symbols Outlined (fonte carregada do Google Fonts).
+   Classe própria em vez de .material-symbols-outlined: a do Google fica fora das
+   camadas do Tailwind e venceria os utilitários de tamanho (text-lg, text-2xl). */
+@utility icon {
+  display: inline-block;
+  overflow: hidden; /* sem a fonte, o nome do ícone não estoura a caixa */
+  font-family: "Material Symbols Outlined";
+  font-weight: normal;
+  font-style: normal;
+  letter-spacing: normal;
+  text-transform: none;
+  white-space: nowrap;
+  direction: ltr;
+  font-feature-settings: "liga";
+  -webkit-font-smoothing: antialiased;
+  user-select: none;
+}
+
+/* Ícone preenchido (eixo FILL) — usado no item ativo do menu */
 @utility icon-filled {
   font-variation-settings: "FILL" 1;
 }
