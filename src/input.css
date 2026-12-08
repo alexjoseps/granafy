@@ -61,6 +61,10 @@
   user-select: none;
 }
 
+/* Variante para o botão nativo do calendário em <input type="date"> (Chrome, Edge, Safari).
+   Ele fica invisível sobre o ícone do design e continua abrindo o seletor de data. */
+@custom-variant date-picker (&::-webkit-calendar-picker-indicator);
+
 /* Ícone preenchido (eixo FILL) — usado no item ativo do menu */
 @utility icon-filled {
   font-variation-settings: "FILL" 1;

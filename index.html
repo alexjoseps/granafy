@@ -85,6 +85,24 @@
     <!-- Filtro por período -->
     <section aria-labelledby="filtro-titulo">
       <h2 id="filtro-titulo" class="sr-only">Filtrar receitas por período</h2>
+      <search>
+        <form class="flex flex-col gap-4 md:flex-row md:items-center">
+          <div class="relative w-full md:w-55">
+            <input id="data-inicial" name="data-inicial" type="date" class="peer relative h-14 w-full rounded-sm border border-outline bg-surface pr-12 pl-4 text-base text-on-surface hover:border-on-surface focus:border-primary focus:outline-1 focus:outline-primary date-picker:absolute date-picker:inset-y-0 date-picker:right-0 date-picker:h-full date-picker:w-12 date-picker:cursor-pointer date-picker:opacity-0">
+            <label for="data-inicial" class="absolute -top-2 left-3 bg-surface px-1 text-xs/4 text-on-surface-variant peer-focus:text-primary">Data inicial</label>
+            <span class="icon pointer-events-none absolute top-4 right-3 size-6 text-2xl/none text-on-surface-variant" aria-hidden="true">calendar_today</span>
+          </div>
+          <div class="relative w-full md:w-55">
+            <input id="data-final" name="data-final" type="date" class="peer relative h-14 w-full rounded-sm border border-outline bg-surface pr-12 pl-4 text-base text-on-surface hover:border-on-surface focus:border-primary focus:outline-1 focus:outline-primary date-picker:absolute date-picker:inset-y-0 date-picker:right-0 date-picker:h-full date-picker:w-12 date-picker:cursor-pointer date-picker:opacity-0">
+            <label for="data-final" class="absolute -top-2 left-3 bg-surface px-1 text-xs/4 text-on-surface-variant peer-focus:text-primary">Data final</label>
+            <span class="icon pointer-events-none absolute top-4 right-3 size-6 text-2xl/none text-on-surface-variant" aria-hidden="true">calendar_today</span>
+          </div>
+          <button type="button" class="flex h-12 items-center justify-center gap-2 rounded-full bg-secondary-container pr-6 pl-4 text-sm/5 font-medium text-on-secondary-container hover:shadow-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+            <span class="icon size-4.5 text-lg/none" aria-hidden="true">filter_list</span>
+            Filtrar
+          </button>
+        </form>
+      </search>
     </section>
 
     <!-- Lista de receitas -->
