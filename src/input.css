@@ -1,3 +1,44 @@
-/* Ponto de entrada do Tailwind CSS v4. Gera css/style.css (npm run build). */
+/* Ponto de entrada do Tailwind CSS v4. Gera css/style.css (npm run build).
+   Único CSS escrito à mão: tokens da identidade visual e o que o Tailwind não cobre. */
 @import "tailwindcss" source(none);
 @source "../index.html";
+
+@theme {
+  /* Fonte: Roboto (Google Fonts), com fallback do sistema */
+  --font-sans: "Roboto", system-ui, sans-serif;
+
+  /* Paleta da marca: Magic Mint (só referenciada pelos tokens semânticos) */
+  --color-magic-mint-50: #eefbf6;
+  --color-magic-mint-100: #d6f5e7;
+  --color-magic-mint-200: #a0e4c9;
+  --color-magic-mint-300: #7ed7b9;
+  --color-magic-mint-400: #49be9b;
+  --color-magic-mint-500: #27a281;
+  --color-magic-mint-600: #188369;
+  --color-magic-mint-700: #136956;
+  --color-magic-mint-800: #125345;
+  --color-magic-mint-900: #10443a;
+  --color-magic-mint-950: #082621;
+
+  /* Tokens semânticos (Material Design 3, tema claro) — use estes no HTML */
+  --color-primary: var(--color-magic-mint-700);
+  --color-primary-hover: var(--color-magic-mint-800);
+  --color-on-primary: #ffffff;
+  --color-primary-container: var(--color-magic-mint-300);
+  --color-on-primary-container: var(--color-magic-mint-950);
+  --color-secondary-container: var(--color-magic-mint-200);
+  --color-on-secondary-container: var(--color-magic-mint-950);
+  --color-surface: #ffffff;
+  --color-surface-container-low: var(--color-magic-mint-50);
+  --color-surface-container: var(--color-magic-mint-100);
+  --color-on-surface: #171d1a;
+  --color-on-surface-variant: #404944;
+  --color-outline: #707974;
+  --color-outline-variant: #bfc9c2;
+  --color-error: #ba1a1a;
+}
+
+/* Ícone preenchido (Material Symbols, eixo FILL) — usado no item ativo do menu */
+@utility icon-filled {
+  font-variation-settings: "FILL" 1;
+}
