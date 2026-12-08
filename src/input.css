@@ -7,6 +7,11 @@
   /* Fonte: Roboto (Google Fonts), com fallback do sistema */
   --font-sans: "Roboto", system-ui, sans-serif;
 
+  /* Headline L (32/40) do M3: título da página e valores dos cards.
+     Os demais estilos (16/24, 14/20, 12/16) já existem no Tailwind: text-base, text-sm, text-xs. */
+  --text-headline-l: 2rem;
+  --text-headline-l--line-height: 2.5rem;
+
   /* Paleta da marca: Magic Mint (só referenciada pelos tokens semânticos) */
   --color-magic-mint-50: #eefbf6;
   --color-magic-mint-100: #d6f5e7;
