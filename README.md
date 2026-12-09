@@ -86,7 +86,7 @@ Mobile-first, testada em 360, 768, 1024 e 1440px, sem rolagem horizontal.
 |---|---|---|---|
 | Menu | barra inferior fixa | barra inferior fixa | menu lateral de 280px |
 | Cabeçalho | título e botão empilhados | lado a lado | lado a lado |
-| Cards | 1 coluna | 3 colunas | 3 colunas |
+| Cards | 1 coluna | 2 colunas | 2 colunas |
 | Filtro | campos empilhados | em linha | em linha |
 | Tabela | cada linha vira um card | tabela | tabela |
 
