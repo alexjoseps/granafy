@@ -5,7 +5,8 @@
   "description": "Granafy: tela Lista de receitas em HTML e Tailwind CSS (FIAP · Fase 4 · View)",
   "scripts": {
     "build": "tailwindcss -i ./src/input.css -o ./css/style.css --minify",
-    "dev": "tailwindcss -i ./src/input.css -o ./css/style.css --watch"
+    "dev": "tailwindcss -i ./src/input.css -o ./css/style.css --watch",
+    "dist": "npm run build && node scripts/dist.mjs"
   },
   "devDependencies": {
     "@tailwindcss/cli": "^4.3.5",
