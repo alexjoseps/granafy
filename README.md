@@ -43,6 +43,14 @@ npm run build   # gera css/style.css minificado
 npm run dev     # recompila a cada alteração (watch)
 ```
 
+## Como gerar o pacote de entrega
+
+```bash
+npm run dist
+```
+
+Recompila o CSS e monta a pasta `dist/` só com os arquivos da tela (`index.html`, `css/` e `img/`), pronta para compactar. A `dist/` é gerada, por isso fica fora do Git.
+
 ## Estrutura de pastas
 
 ```
@@ -56,6 +64,8 @@ granafy/
 │   ├── granafy-logo.svg          # logotipo horizontal (fundo claro)
 │   ├── granafy-logo-negativo.svg # logotipo para fundo escuro (reserva)
 │   └── granafy-simbolo.svg       # símbolo / favicon
+├── scripts/
+│   └── dist.mjs        # monta a pasta dist/ (npm run dist)
 ├── package.json
 └── package-lock.json
 ```
