@@ -1,0 +1,71 @@
+/* Ponto de entrada do Tailwind CSS v4. Gera css/style.css (npm run build).
+   Único CSS escrito à mão: tokens da identidade visual e o que o Tailwind não cobre. */
+@import "tailwindcss" source(none);
+@source "../index.html";
+
+@theme {
+  /* Fonte: Roboto (Google Fonts), com fallback do sistema */
+  --font-sans: "Roboto", system-ui, sans-serif;
+
+  /* Headline L (32/40) do M3: título da página e valores dos cards.
+     Os demais estilos (16/24, 14/20, 12/16) já existem no Tailwind: text-base, text-sm, text-xs. */
+  --text-headline-l: 2rem;
+  --text-headline-l--line-height: 2.5rem;
+
+  /* Paleta da marca: Magic Mint (só referenciada pelos tokens semânticos) */
+  --color-magic-mint-50: #eefbf6;
+  --color-magic-mint-100: #d6f5e7;
+  --color-magic-mint-200: #a0e4c9;
+  --color-magic-mint-300: #7ed7b9;
+  --color-magic-mint-400: #49be9b;
+  --color-magic-mint-500: #27a281;
+  --color-magic-mint-600: #188369;
+  --color-magic-mint-700: #136956;
+  --color-magic-mint-800: #125345;
+  --color-magic-mint-900: #10443a;
+  --color-magic-mint-950: #082621;
+
+  /* Tokens semânticos (Material Design 3, tema claro) — use estes no HTML */
+  --color-primary: var(--color-magic-mint-700);
+  --color-primary-hover: var(--color-magic-mint-800);
+  --color-on-primary: #ffffff;
+  --color-primary-container: var(--color-magic-mint-300);
+  --color-on-primary-container: var(--color-magic-mint-950);
+  --color-secondary-container: var(--color-magic-mint-200);
+  --color-on-secondary-container: var(--color-magic-mint-950);
+  --color-surface: #ffffff;
+  --color-surface-container-low: var(--color-magic-mint-50);
+  --color-surface-container: var(--color-magic-mint-100);
+  --color-on-surface: #171d1a;
+  --color-on-surface-variant: #404944;
+  --color-outline: #707974;
+  --color-outline-variant: #bfc9c2;
+  --color-error: #ba1a1a;
+}
+
+/* Ícones Material Symbols Outlined (fonte carregada do Google Fonts).
+   Classe própria em vez de .material-symbols-outlined: a do Google fica fora das
+   camadas do Tailwind e venceria os utilitários de tamanho (text-lg, text-2xl). */
+@utility icon {
+  display: inline-block;
+  overflow: hidden; /* sem a fonte, o nome do ícone não estoura a caixa */
+  font-family: "Material Symbols Outlined";
+  font-weight: normal;
+  font-style: normal;
+  letter-spacing: normal;
+  text-transform: none;
+  white-space: nowrap;
+  direction: ltr;
+  font-feature-settings: "liga";
+  -webkit-font-smoothing: antialiased;
+  user-select: none;
+}
+
+/* Variante para o botão nativo do calendário em <input type="date"> (Chrome, Edge, Safari).
+   Ele fica invisível sobre o ícone do design e continua abrindo o seletor de data. */
+@custom-variant date-picker (&::-webkit-calendar-picker-indicator);
+
+/* Ícone preenchido (eixo FILL) — usado no item ativo do menu */
+@utility icon-filled {
+  font-variation-settings: "FILL" 1;
+}
